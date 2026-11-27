@@ -29,4 +29,25 @@ class TreeNode:
 
 
 def is_same_tree(p: Optional[TreeNode], q: Optional[TreeNode]) -> bool:
-    raise NotImplementedError
+    return get_tree_str(p) == get_tree_str(q)
+
+def get_tree_str(root: Optional[TreeNode]) -> str:
+    if root is None:
+        return "#"
+    return f"{root.val},{get_tree_str(root.left)},{get_tree_str(root.right)}"
+
+def get_tree_str1(root: Optional[TreeNode]) -> str:
+    result = []
+    stack = [root]
+
+    while stack:
+        root = stack.pop()
+
+        if root is None:
+            result.append("None")
+        else:
+            result.append(str(root.val))
+            stack.append(root.left)
+            stack.append(root.right)    
+
+    return "".join(result)
