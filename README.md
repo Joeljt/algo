@@ -15,12 +15,12 @@
 
 | 状态 | 内容 |
 | --- | --- |
-| 已完成 | 同向双指针 283、27；滑动窗口 209、3、643；哈希 1、49、128（217 作热身）；对撞指针 167、11、15；区间 56、57、435；栈 20、155、739；二分 704、35、34 |
-| 进行中（链表，11/16–11/22） | [206](leetcode/e206_reverse_linked_list/solution.py)、[21](leetcode/e21_merge_two_sorted_lists/solution.py)、[141](leetcode/e141_linked_list_cycle/solution.py)。本地测试通过；LeetCode AC 与默写按 [PLAN.md](PLAN.md) 自查 |
-| 已建模板 | 树的深度优先（11/23–11/29）：[104](leetcode/e104_maximum_depth_of_binary_tree/solution.py)、[100](leetcode/e100_same_tree/solution.py)、[543](leetcode/e543_diameter_of_binary_tree/solution.py)。广度优先（11/30–12/6）：[102](leetcode/m102_binary_tree_level_order_traversal/solution.py)、[199](leetcode/m199_binary_tree_right_side_view/solution.py)、[200](leetcode/m200_number_of_islands/solution.py) |
-| 复习 | 规则见 [PLAN.md 复习](PLAN.md#复习)。当前 A 级：283、209、1、167、56、20、704；B 级：27、3、643、49、128、11、15、57、435、155、739、35、34 |
+| 已完成 | 同向双指针 283、27；滑动窗口 209、3、643；哈希 1、49、128（217 作热身）；对撞指针 167、11、15；区间 56、57、435；栈 20、155、739；二分 704、35、34；链表 206、21、141；树的深度优先 104、100、543；广度优先 102、199、200。本地测试通过；LeetCode AC 与默写按 [PLAN.md](PLAN.md) 自查 |
+| 即将开始（堆，12/28–1/3） | [703](leetcode/e703_kth_largest_element_in_a_stream/solution.py)、[1046](leetcode/e1046_last_stone_weight/solution.py)、[347](leetcode/m347_top_k_frequent_elements/solution.py) |
+| 已建模板 | 堆（12/28–1/3）：703、1046、347。回溯（1/4–1/10）：[78](leetcode/m78_subsets/solution.py)、[46](leetcode/m46_permutations/solution.py)、[39](leetcode/m39_combination_sum/solution.py) |
+| 复习 | 规则见 [PLAN.md 复习](PLAN.md#复习)。当前 A 级：283、209、1、167、56、20、704、206、104、102；B 级：27、3、643、49、128、11、15、57、435、155、739、35、34、21、141、100、543、199、200 |
 
-模板建到广度优先周（11/30–12/6）。堆及之后到了那一周再建。
+模板建到回溯周（1/4–1/10）。贪心及之后到了那一周再建。
 
 ## 命令
 
